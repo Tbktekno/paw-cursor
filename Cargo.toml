@@ -1,0 +1,8 @@
+[package]
+name = "pawcursor"
+version = "0.5.1"
+edition = "2021"
+license = "MIT"
+
+[dependencies]
+x11rb = {version="0.13",features=["shape","xfixes","xinput"]}

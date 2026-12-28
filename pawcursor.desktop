@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=PawCursor
+Comment=Aktifkan atau matikan kursor kucing (X11)
+Exec=pawcursor
+Icon=pawcursor
+Terminal=false
+Categories=Utility;
